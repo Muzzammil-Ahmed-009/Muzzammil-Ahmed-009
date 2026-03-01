@@ -7,6 +7,8 @@ A 3rd year Computer Science student at Institute of Space Technology, Islamabad.
 🔹 Strong in: Android Development, Web Applications
 🔹 Languages: C++, Python
 🔹 Goal: Becoming an AI-focused Software Engineer
+
+
 👯 I’m looking to collaborate on:
           Machine Learning projects, Android applications, and real-world web-based systems.
 
