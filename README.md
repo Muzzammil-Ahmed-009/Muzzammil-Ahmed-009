@@ -1,7 +1,7 @@
 
 Hi, I’m Muzzammil Ahmed 👋
 
-A 3rd year Computer Science student at Institute of Space Technology, Islamabad.
+Final Year Computer Science student at Institute of Space Technology, Islamabad.
 
 🔹 Currently learning: Machine Learning
 🔹 Strong in: Android Development, Web Applications
